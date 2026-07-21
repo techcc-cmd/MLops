@@ -1,0 +1,10 @@
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+run.log
+metrics.json

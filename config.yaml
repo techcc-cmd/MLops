@@ -1,0 +1,5 @@
+data:
+  close_column: "close"
+processing:
+  rolling_window: 20
+  random_seed: 42
